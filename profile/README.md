@@ -98,15 +98,15 @@ Os repositórios são privados e de uso interno. Cada um é um espelho com CI/CD
 
 | Repositório | O que tem | Acesso |
 |---|---|---|
-| [sistema-aprendizado](https://github.com/PMF-projetos/sistema-aprendizado) | HelpDTI: base de conhecimento da equipe de TI da Prefeitura Municipal de Florianópolis, com procedimentos, assistente de IA que responde só com o que está documentado, prática guiada e chamados. Espelho de estevam5s/sistema-aprendizado com CI/CD. | privado · [site](https://www.helpdti.com.br) |
-| [servidor-provisionamento-pmf](https://github.com/PMF-projetos/servidor-provisionamento-pmf) | Provisionamento das estações da Prefeitura de Florianópolis por boot PXE com FOG Project: imagem do Windows com Sysprep, drivers por modelo, ingresso no Active Directory, painel e site. Espelho de estevam5s/servidor-provisionamento-pmf com CI/CD. | privado · [site](https://painel-provisionamento-pmf.vercel.app) |
-| [clima-casa](https://github.com/PMF-projetos/clima-casa) | Clima Escritório (zynio): ar-condicionado, luzes, cafeteira, persianas e fechadura do escritório num painel só, pelo navegador, celular, Alexa e Google Home. Espelho de estevam5s/clima-casa com CI; não faça push direto aqui. | privado |
+| [helpdti](https://github.com/PMF-projetos/helpdti) | HelpDTI: base de conhecimento da equipe de TI da Prefeitura Municipal de Florianópolis, com procedimentos, assistente de IA que responde só com o que está documentado, prática guiada e chamados. Espelho de estevam5s/sistema-aprendizado com CI/CD. | privado · [site](https://www.helpdti.com.br) |
+| [fog](https://github.com/PMF-projetos/fog) | Provisionamento das estações da Prefeitura de Florianópolis por boot PXE com FOG Project: imagem do Windows com Sysprep, drivers por modelo, ingresso no Active Directory, painel e site. Espelho de estevam5s/servidor-provisionamento-pmf com CI/CD. | privado · [site](https://painel-provisionamento-pmf.vercel.app) |
+| [zynio](https://github.com/PMF-projetos/zynio) | Clima Escritório (zynio): ar-condicionado, luzes, cafeteira, persianas e fechadura do escritório num painel só, pelo navegador, celular, Alexa e Google Home. Espelho de estevam5s/clima-casa com CI; não faça push direto aqui. | privado |
 | [raiox](https://github.com/PMF-projetos/raiox) | Raio-X: mostra o IP público, o sistema operacional e a rede de quem acessa, lidos pelo navegador e sem guardar nada. Espelho de estevam5s/raiox com CI/CD e deploy na Vercel. | privado · [site](https://raiox-plum.vercel.app) |
 
 ### Como trabalhamos
 
-- **Espelho, não origem.** Não faça push direto nestes repositórios: a CI copia do repositório de desenvolvimento e
-  roda build e testes a cada mudança.
+- **Dois repositórios, sempre iguais.** Cada projeto tem o repositório pessoal de desenvolvimento e este, da organização.
+  Um workflow copia branches e tags nos dois sentidos, sem forçar; CI roda nos dois e o deploy sai daqui.
 - **Dado de servidor e de rede fica fora.** Nada de nome, matrícula, IP interno ou dado de rede em commit, issue ou print.
 - **IA presa à documentação.** O assistente do HelpDTI responde só com o que está escrito; o que não está vira tarefa
   para documentar.
